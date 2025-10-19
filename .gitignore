@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+build/
+
+# Java
+*.class
+*.log
